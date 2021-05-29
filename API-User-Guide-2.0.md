@@ -23,14 +23,14 @@ The `service_id` element contains  the service identifier, the `transport_stream
 The function selects the service specified by the `service` parameter (selecting the video, audio, data and subtitle components if they are available) and returns with `STATUS` of `OK`.   
 If the service is not selected successfully, the function returns with `STATUS` of `NOT_OK`.
 
-## 1. Service Selection by Favorite Channel Number
+## 2. Service Selection by Favorite Channel Number
 This function selects a service by a favorite channel number.   
 
 
 `STATUS APISelFavService(UBYTE fav_channel_number, SERV_REF *service)`
 
 The number of the favorite channel to be selected is specified by the `fav_channel_number` parameter. The favorite channel number must be greater than or equal to 0 and less than the number of favorite channels for which memory was reserved during initialization using the `InitFavChannels` function.   
-The function selects the service assigned to the specified favorite channel (selecting the video, audio, data and subtitle components if they are available), stores the service reference for the service in the `SERV_REF` structure pointed to by the `service` parameter and returns with `STATUS` of `OK`. The `SERV_REF` structure is described in [section1]().   
+The function selects the service assigned to the specified favorite channel (selecting the video, audio, data and subtitle components if they are available), stores the service reference for the service in the `SERV_REF` structure pointed to by the `service` parameter and returns with `STATUS` of `OK`. The `SERV_REF` structure is described above.   
 If the specified favorite channel number is invalid, the function returns with a `STATUS` of `NUMER_OUT_OF_RANGE`.   
 If the service reference data for the specified favorite channel number cannot be retrieved (from the NVRAM), the function returns with a `STATUS` of `NO_SERVICE_DATA`.   
 If the service is not selected successfully, the function returns with `STATUS` of `NOT_OK`.
