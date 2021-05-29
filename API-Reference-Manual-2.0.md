@@ -34,7 +34,7 @@ Core layer
 ### Comments: 
 None
 
-# 2. APISelFavService
+## 2. APISelFavService
 
 ### Description
 This function selects a service specified by a favorite channel number.
@@ -54,9 +54,9 @@ This function selects a service specified by a favorite channel number.
 |`fav_channel_number`|>=0 and < number of favorite channels for which memory was reserved during initialization
 
 ### Actions
-Selects the service assigned to the favorite channel number specified by the `fav_channel_number` parameter (selecting the video, audio, data and subtitle components if they are available), stores the service reference for the service in the `SERV_REF` structure pointed to by the `service` parameter and returns with `STATUS` of `OK`.
-If the specified favorite channel number is invalid, the function returns with a `STATUS` of `NUMER_OUT_OF_RANGE`.
-If the service reference data for the specified favorite channel number cannot be retrieved (from the NVRAM), the function returns with a `STATUS` of `NO_SERVICE_DATA`.
+Selects the service assigned to the favorite channel number specified by the `fav_channel_number` parameter (selecting the video, audio, data and subtitle components if they are available), stores the service reference for the service in the `SERV_REF` structure pointed to by the `service` parameter and returns with `STATUS` of `OK`.   
+If the specified favorite channel number is invalid, the function returns with a `STATUS` of `NUMER_OUT_OF_RANGE`.   
+If the service reference data for the specified favorite channel number cannot be retrieved (from the NVRAM), the function returns with a `STATUS` of `NO_SERVICE_DATA`.   
 If the service is not selected successfully, the function returns with `STATUS` of `NOT_OK`.
 
 ### Returned `STATUS` Values
@@ -73,3 +73,4 @@ Core layer
 
 ### Comments: 
 None
+
